@@ -9,6 +9,7 @@
 ![微信 8.0.75](https://img.shields.io/badge/WeChat-8.0.75-07C160?style=flat-square)
 ![iOS 17](https://img.shields.io/badge/iOS-17.0-000000?style=flat-square&logo=apple)
 ![arm64](https://img.shields.io/badge/arch-arm64-555?style=flat-square)
+![version](https://img.shields.io/badge/version-0.0.1-2F80ED?style=flat-square)
 
 </div>
 
@@ -17,6 +18,10 @@
   <img src="docs/settings-menu.jpg" width="30%" alt="外部分享菜单开关">
   <img src="docs/settings-entry.jpg" width="30%" alt="设置入口">
 </p>
+
+**版本** 0.0.1
+
+**GitHub 主页** [github.com/Admin6016](https://github.com/Admin6016)
 
 ---
 
