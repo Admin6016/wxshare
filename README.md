@@ -4,6 +4,12 @@
 
 本仓库 **不含源码**，只提供可注入的插件文件（`Wxshare.dylib`，见 [Releases](../../releases)）。
 
+<p align="center">
+  <img src="docs/forward-panel.jpg" width="30%" alt="转发到其他应用：通用分享">
+  <img src="docs/settings-menu.jpg" width="30%" alt="外部分享菜单开关">
+  <img src="docs/settings-entry.jpg" width="30%" alt="设置入口">
+</p>
+
 ## 能导出什么
 
 | 类型 | 处理方式 |
